@@ -1,0 +1,2 @@
+addition:14
+multiplication:49

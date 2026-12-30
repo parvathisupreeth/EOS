@@ -1,0 +1,8 @@
+Assignment 1: Log File Management Using ThreadsProblem Statement:Write two separate C programs, app.c and logger.c, that communicate using a Named Pipe (FIFO).
+The app program reads messages line by line from messages.txt and sends them to the logger through a FIFO.
+The logger program creates two threads (L1 and L2) to receive messages and write them into app.log.
+Use a mutex to ensure that both threads do not write to the log file simultaneously.
+Create a third thread (L3) to monitor the log file size.When app.log exceeds 1 KB, L3 should rename it to app.log.1 and create a new app.log.
+Use a semaphore to wake up L3 only when log rotation is required.Once all messages are received, terminate all three threads gracefully.Assignment 1: Log File Management Using Threads Problem Statement:Write two separate C programs, app.c and logger.c, that communicate using a Named Pipe (FIFO).
+The app program reads messages line by line from messages.txt and sends them to the logger through a FIFO.
+The logger programss--kps
